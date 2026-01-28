@@ -1,0 +1,5 @@
+name: test-component
+components:
+  testComponent:
+    outputs:
+      output: the-output
